@@ -1,0 +1,17 @@
+Title : المجلس المحلي لمدينة الباب يصدر تعميم لمزودي شبكات الإنترنت ( فرعي – رئيسي ) في مدينة الباب
+Date  : 2020-09-07
+Type  : قرار / تعميم إداري
+Lang  : التركية
+Entity: المجلس المحلي لمدينة الباب
+Issuer: المجلس المحلي لمدينة الباب
+URL   : https://syrianmemory.org/archive/documents/5fc754c70194670001de4830
+ID    : 5fc754c70194670001de4830
+======================================================================
+
+
+المجلس المحلي لمدينة الباب
+تعميم
+مزودي شبكات الإنترنت ( فرعي – رئيسي ) في مدينة الباب نعلمكم بما يلي:
+1- 15 Eylül 2020 tarihinden itibaren Türkiye üzerinden sadece fiberoptik kablo ile internet hizmeti sağlanacaktır.
+2- 15 Eylül 2020 tarihinden itibaren Türkiye üzerinden antenler ile internet alımı durdurulacaktır. Bu tarihten itibaren bölgedeki tüm antenler (radyolink) 22.09.2020 tarihine kadar iletişimi durdurularak indirilecektir.
+3-Meclislerden ruhsat almayan yerel firmalar internet satışı yapamayacaklardır.

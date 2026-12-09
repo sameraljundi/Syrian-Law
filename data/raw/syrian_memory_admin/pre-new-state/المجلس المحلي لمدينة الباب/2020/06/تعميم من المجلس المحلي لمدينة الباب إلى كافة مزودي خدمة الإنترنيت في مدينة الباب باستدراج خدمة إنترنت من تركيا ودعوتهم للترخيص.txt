@@ -1,0 +1,16 @@
+Title :  تعميم من المجلس المحلي لمدينة الباب إلى كافة مزودي خدمة الإنترنيت في مدينة الباب باستدراج خدمة إنترنت من تركيا ودعوتهم للترخيص
+Date  : 2020-06-01
+Type  : قرار / تعميم إداري
+Lang  : التركية
+Entity: المجلس المحلي لمدينة الباب
+Issuer: المجلس المحلي لمدينة الباب
+URL   : https://syrianmemory.org/archive/documents/5fc897d907c2f20001d003f4
+ID    : 5fc897d907c2f20001d003f4
+======================================================================
+
+المجلس المحلي لمدينة الباب
+مديرية الكهرباء والاتصالات
+
+تعميم إلى كافة مزودي خدمة الإنترنيت في مدينة الباب.
+Duyuru
+01.06.2020 tarihinden itibaren Türkiye’den fiber hat ile gelen internet faaliyete başlayacaktır. İnternet daüıtımı yapan şirketlerin 30.06.2020 tarihine kadar yerel meclisten ruhsat almaları gerekmektedir. Bu tarihten sonra uydu üzerinden internet satışı yapılamayacaktır.

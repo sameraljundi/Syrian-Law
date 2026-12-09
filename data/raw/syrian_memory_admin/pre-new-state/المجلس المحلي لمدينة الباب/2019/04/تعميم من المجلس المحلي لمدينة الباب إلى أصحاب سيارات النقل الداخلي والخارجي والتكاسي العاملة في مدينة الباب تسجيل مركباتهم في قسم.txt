@@ -1,0 +1,15 @@
+Title : تعميم من المجلس المحلي لمدينة الباب إلى أصحاب سيارات النقل الداخلي والخارجي والتكاسي العاملة في مدينة الباب تسجيل مركباتهم في قسم المرور بالباب
+Date  : 2019-04-22
+Type  : قرار / تعميم إداري
+Lang  : التركية
+Entity: المجلس المحلي لمدينة الباب
+Issuer: المجلس المحلي لمدينة الباب
+URL   : https://syrianmemory.org/archive/documents/5fdf3aff4972fc000198bd1c
+ID    : 5fdf3aff4972fc000198bd1c
+======================================================================
+
+نظراً للظروف الأمنية التي تمر بها المدينة وحرصاً على أمن المنطقة.
+يطلب من جميع أصحاب سيارات النقل الداخلي والخارجي والتكاسي العاملة في مدينة الباب تسجيل مركباتهم في قسم المرور بالباب
+تسجيل المركبات خلال مدة أقصاها شهر من تاريخ هذا التعميم تحت طائلة إلغاء تراخيصهم
+Bölgedeki güvenli ortamın devamını sağlamak amacıyla, Elbab'ta her türlü taşımacılık ve taksicilik yapan kişilerin trafik tescilden araçlarına ruhsat ve plaka almaları gerekmektedir.
+Bu araçların en geç bir ay içerisinde tescil edilmesi gerekmektedir. 

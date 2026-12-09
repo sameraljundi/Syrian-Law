@@ -1,0 +1,252 @@
+# Syrian Memory Scrapers & Data
+
+Scrapers for [الذاكرة السورية](https://syrianmemory.org) (Syrian Memory Archive). Document scrapers call the site’s live JSON API (`/api/proxy`) and save files by date (and optionally by issuing entity).
+
+There is **no API server in this repo** — only client scrapers that talk to `https://syrianmemory.org`.
+
+## Target repo layout
+
+Put all scrapers under `utility/`. Keep scraped data at the repo root (or move `OUTPUT_DIR` if you prefer a `data/` prefix).
+
+```text
+<target-repo>/
+  README.md
+  requirements.txt
+  utility/
+    scraper.py                 # مرسوم / قانون (+ قرار by default)
+    scraper_gazette.py         # الجريدة الرسمية
+    scraper_mou.py             # مذكرة تفاهم
+    scraper_entities.py        # archive entities (legacy)
+    scraper_figures.py         # archive figures (legacy)
+  syrian_memory_output/        # decrees — created when you run scraper.py
+  syrian_memory_gazette_output/
+  syrian_memory_mou_output/
+  syrian_memory_entities_output/
+  syrian_memory_figures_output/
+```
+
+Output paths in each script are **relative to the current working directory**. Run commands from the **repo root** so folders like `syrian_memory_output/` appear next to `utility/`, not inside it.
+
+## Setup
+
+```bash
+cd <target-repo>
+python3 -m venv venv
+source venv/bin/activate          # Windows: venv\Scripts\activate
+pip install -r requirements.txt
+```
+
+Use `python3` or `./venv/bin/python` if `python` is not on PATH.
+
+```bash
+./venv/bin/python utility/scraper.py --help
+```
+
+## Scrapers
+
+| Script | Document type | Type UUID | Output folder | Layout |
+|--------|---------------|-----------|---------------|--------|
+| `utility/scraper.py` | مرسوم / قانون (+ قرار by default) | `b2be90be-…8038`, `0763a460-…8b25` | `syrian_memory_output/` | `{YYYY}/{MM}/{title}.*` |
+| `utility/scraper_gazette.py` | الجريدة الرسمية | `935905f8-…0a84` | `syrian_memory_gazette_output/` | `{YYYY}/{MM}/{title}.*` |
+| `utility/scraper_mou.py` | مذكرة تفاهم | `f83282bb-…de5e9` | `syrian_memory_mou_output/` | `{entity}/{YYYY}/{MM}/{title}.*` |
+| `utility/scraper_entities.py` | Archive entities | — | `syrian_memory_entities_output/` | flat `images/` + `results.json` |
+| `utility/scraper_figures.py` | Archive figures | — | `syrian_memory_figures_output/` | flat `images/` + `results.json` |
+
+Search URLs (no date filter = full catalog for that type):
+
+- Decrees/laws: https://syrianmemory.org/archive/documents/search?documentsTypes=b2be90be-58ac-47e0-8b9f-581f0c8f8038&sort=updatedAt_desc&pageSize=100
+- Gazette: https://syrianmemory.org/archive/documents/search?documentsTypes=935905f8-561a-4431-af4b-963d3d110a84&sort=updatedAt_desc&pageSize=100
+- MoU: https://syrianmemory.org/archive/documents/search?documentsTypes=f83282bb-06f4-44c2-a9b8-c458105de5e9&sort=updatedAt_desc&pageSize=20
+
+### Run examples
+
+From the **repo root**:
+
+```bash
+# Decrees / laws only (~218 on the site)
+./venv/bin/python utility/scraper.py --fresh --doc-types b2be90be-58ac-47e0-8b9f-581f0c8f8038
+
+# Decrees/laws + قرارات (default DOC_TYPES in scraper.py)
+./venv/bin/python utility/scraper.py --fresh
+
+# Official gazette (~210)
+./venv/bin/python utility/scraper_gazette.py --fresh
+
+# Memoranda of understanding (~215)
+./venv/bin/python utility/scraper_mou.py --fresh
+
+# Smoke test
+./venv/bin/python utility/scraper_mou.py --max-docs 5
+```
+
+### Common CLI flags
+
+| Flag | Meaning |
+|------|---------|
+| `--fresh` | Ignore cached `results.json` and re-scrape everything |
+| `--max-docs N` | Only process the first N document IDs |
+| `--doc-types UUID …` | Override the default document-type filter(s) |
+
+Without `--fresh`, runs **resume**: documents already saved in the expected folder layout are skipped. Progress is checkpointed into `results.json` every 25 newly fetched docs.
+
+## How document scrapers work
+
+1. **Search** — `POST /api/proxy/archive/documents/search` with `documentsTypes` (and optional `publishDate` ranges). Paginate until all IDs are collected.
+2. **Fetch** — `GET /api/proxy/archive/documents/{id}` for metadata, text, and attachment metadata.
+3. **Download** — Attachments via `/api/file/blob169/{FileToken}` (falls back to `_id`).
+4. **Save** — Title-named files under year/month (and entity for MoU), plus a companion `.txt` and a catalog `results.json`.
+
+Optional date windows are controlled by `SEARCH_DATE_RANGES` in each script. Leave it empty (`[]`) to match the website (no `publishDate` filter).
+
+## API reference
+
+Base host: `https://syrianmemory.org`
+
+| Endpoint | Method | Purpose |
+|----------|--------|---------|
+| `/api/proxy/archive/documents/search` | `POST` | Paginated search (`filters.documentsTypes`, optional `publishDate`, `page`, `pageSize`) |
+| `/api/proxy/archive/documents/{id}` | `GET` | Full document body |
+| `/api/file/blob169/{FileToken}` | `GET` | Binary attachment download |
+
+Defined in each document scraper as:
+
+```python
+BASE_URL     = "https://syrianmemory.org"
+SEARCH_API   = f"{BASE_URL}/api/proxy/archive/documents/search"
+DOCUMENT_API = f"{BASE_URL}/api/proxy/archive/documents"
+```
+
+The public HTML search UI is App Router–based and no longer embeds `__NEXT_DATA__`; always use `/api/proxy` for scraping.
+
+## Data layout
+
+### Decrees / gazette (`YYYY/MM`)
+
+```text
+syrian_memory_output/
+  2026/
+    11/
+      المرسوم 203 لعام 2026 - تعيين ....txt
+      المرسوم 203 لعام 2026 - تعيين ....jpg
+  results.json
+  report.txt
+
+syrian_memory_gazette_output/
+  2026/
+    08/
+      الجريدة الرسمية - 2026 - العدد 32 - الجزء الأول.pdf
+      الجريدة الرسمية - 2026 - العدد 32 - الجزء الأول.txt
+  results.json
+  report.txt
+```
+
+### MoU (`entity/YYYY/MM`)
+
+`entity` is the primary `destination` label (gov / org party). Missing dates go under `{entity}/unknown/`.
+
+```text
+syrian_memory_mou_output/
+  مركز توثيق الانتهاكات في سوريا/
+    2011/
+      07/
+        بيان التعاون بين ....pdf
+        بيان التعاون بين ....txt
+  results.json
+  report.txt
+```
+
+### Filenames
+
+- Taken from the document **title** (same string shown on the site).
+- Unsafe path characters (`:`, `/`, `\`, …) are sanitized; `:` becomes ` - `.
+- Names are truncated to stay within the 255-byte filesystem limit.
+- Duplicate titles in the same folder get a short `_{doc_id[:6]}` suffix.
+- Multi-attachment docs use `_1`, `_2`, … before the extension.
+
+### `results.json` (document scrapers)
+
+Each record is roughly:
+
+```json
+{
+  "id": "6afdd150c86a19f7a55b7923",
+  "url": "https://syrianmemory.org/archive/documents/...",
+  "title": "المرسوم 203 لعام 2026: …",
+  "date": "2026-11-05",
+  "type": "مرسوم / قانون",
+  "language": "العربية",
+  "issuer": "…",
+  "entity": "…",
+  "text": "…",
+  "textPath": "syrian_memory_…/2026/11/….txt",
+  "files": [
+    {
+      "type": "file",
+      "id": "…",
+      "fileName": "….jpg",
+      "contentType": "image/jpeg",
+      "size": 88912,
+      "fileUrl": "https://…",
+      "localPath": "syrian_memory_…/2026/11/….jpg"
+    }
+  ],
+  "images": ["syrian_memory_…/2026/11/….jpg"]
+}
+```
+
+Notes:
+
+- `entity` is present on MoU (and any entity-aware scrapers); decrees/gazette may omit it.
+- If there are no attachments, `files` is `[{"type": "text", "content": "…"}]`.
+- `images` lists local attachment paths (PDF/image); name is historical.
+- Failed fetches include `"error"` and empty `files` / `images`.
+
+### Entities & figures (legacy scrapers)
+
+| Output | Approx. size | Contents |
+|--------|--------------|----------|
+| `syrian_memory_entities_output/` | ~10k entities | `results.json`, `report.txt`, `images/` |
+| `syrian_memory_figures_output/` | ~5.7k figures | `results.json`, `report.txt`, `images/` |
+
+These still use the older page/`__NEXT_DATA__` style and a flat `images/` folder. Prefer the document scrapers above for new archival dumps.
+
+## Files to copy into the target repo
+
+**Code (into `utility/`):**
+
+```text
+scraper.py
+scraper_gazette.py
+scraper_mou.py
+scraper_entities.py
+scraper_figures.py
+```
+
+**Root:**
+
+```text
+README.md
+requirements.txt
+```
+
+**Optional data** (large; gazette alone is multi‑GB — use Git LFS or a separate release):
+
+```text
+syrian_memory_output/
+syrian_memory_gazette_output/
+syrian_memory_mou_output/
+syrian_memory_entities_output/
+syrian_memory_figures_output/
+```
+
+## Tips
+
+- Be polite: default delay is ~1s between document requests.
+- Large catalogs can take hours; use resume (omit `--fresh`) after interrupts.
+- If `venv/bin/python` breaks after a Homebrew Python upgrade, recreate the venv:
+
+```bash
+rm -rf venv
+python3 -m venv venv
+./venv/bin/pip install -r requirements.txt
+```
