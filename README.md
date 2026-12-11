@@ -1,8 +1,36 @@
-# Syrian Memory Scrapers & Data
+# Syrian legal archives and tools
 
-Scrapers for [الذاكرة السورية](https://syrianmemory.org) (Syrian Memory Archive). Document scrapers call the site’s live JSON API (`/api/proxy`) and save files by date (and optionally by issuing entity).
+[اقرأ هذا الدليل بالعربية](README.ar.md).
 
-There is **no API server in this repo** — only client scrapers that talk to `https://syrianmemory.org`.
+This repository collects Syrian legal-source links, locally archived laws, and tools for building searchable HTML indexes. It also includes scrapers for the [Syrian Memory Archive](https://syrianmemory.org).
+
+## Browse the generated indexes
+
+- [Syrian laws archive](syrian_laws_archive.html): historical laws from 1920–2024 and Syrian Memory laws, decrees, and selected administrative records. Filter by entity, year, and document type.
+- [Government legal sources](government_laws.html): direct legal-page and document links collected from official government websites and entity sites listed in the Syrian Zone directory.
+- [English laws and legal references](government_laws_english.html): English-language government links and other legal references, including SYRIA.LAW.
+
+## Rebuild the indexes
+
+Run these commands from the repository root:
+
+```bash
+python3 utility/scraper_gov_laws.py
+python3 utility/build_english_laws_page.py
+python3 utility/build_syrian_laws_archive_page.py
+```
+
+The official-site crawler builds a link index; it does not archive every legal text. The archive page reads the local files under `data/raw/`. Its administrative records are limited to 2025 and 2026, and it excludes the `pre-new-state/` directory.
+
+Historical entity attribution is best-effort: the builder uses explicit title or text evidence where available, then conservative inference. Clear spelling and official-name variants are grouped under canonical entity names, while distinct institutions remain separate. Records without enough evidence stay unidentified.
+
+## Hosted preview
+
+The current [Vercel deployment](https://syrian-law-vercel-gy1yqjqj-hadw1gw47-smartfusion.vercel.app) is access-protected and may require a Vercel sign-in. It is a static snapshot, not an automatic deployment from this repository. Large source files are not included in the hosted package; links from the hosted indexes point to their GitHub raw copies.
+
+## Syrian Memory scraper reference
+
+The document scrapers call Syrian Memory’s live JSON API (`/api/proxy`) and save files by date and, for entity-aware collections, by issuing entity. There is no API server in this repository; these are client-side collection tools.
 
 ## Target repo layout
 
@@ -14,6 +42,7 @@ Put all scrapers under `utility/`. Keep scraped data at the repo root (or move `
   requirements.txt
   utility/
     scraper.py                 # مرسوم / قانون (+ قرار by default)
+    scraper_admin.py           # administrative decisions / circulars
     scraper_gazette.py         # الجريدة الرسمية
     scraper_mou.py             # مذكرة تفاهم
     scraper_entities.py        # archive entities (legacy)
@@ -47,10 +76,13 @@ Use `python3` or `./venv/bin/python` if `python` is not on PATH.
 | Script | Document type | Type UUID | Output folder | Layout |
 |--------|---------------|-----------|---------------|--------|
 | `utility/scraper.py` | مرسوم / قانون (+ قرار by default) | `b2be90be-…8038`, `0763a460-…8b25` | `syrian_memory_output/` | `{YYYY}/{MM}/{title}.*` |
+| `utility/scraper_admin.py` | Administrative decisions / circulars (full type catalog) | `93f735f3-…9e7dc` | `syrian_memory_admin_output/` | `{entity}/{YYYY}/{MM}/{title}.*` |
 | `utility/scraper_gazette.py` | الجريدة الرسمية | `935905f8-…0a84` | `syrian_memory_gazette_output/` | `{YYYY}/{MM}/{title}.*` |
 | `utility/scraper_mou.py` | مذكرة تفاهم | `f83282bb-…de5e9` | `syrian_memory_mou_output/` | `{entity}/{YYYY}/{MM}/{title}.*` |
 | `utility/scraper_entities.py` | Archive entities | — | `syrian_memory_entities_output/` | flat `images/` + `results.json` |
 | `utility/scraper_figures.py` | Archive figures | — | `syrian_memory_figures_output/` | flat `images/` + `results.json` |
+
+The admin scraper collects the full document-type catalog. The combined legal archive index applies the narrower 2025–2026 date scope to the local admin archive and excludes `pre-new-state/`.
 
 ### Official government laws and documents
 
