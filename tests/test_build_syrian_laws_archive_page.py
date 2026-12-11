@@ -312,6 +312,11 @@ class SyrianLawsArchivePageTests(unittest.TestCase):
         self.assertIn('href="#main">انتقل إلى المحتوى</a>', page)
         self.assertIn('data-year="2024"', page)
         self.assertIn("مذكورة في العنوان", page)
+        self.assertIn(
+            '<span>التصنيف: مذكورة في العنوان</span>'
+            '<span class="category">الفئة: قانون</span>',
+            page,
+        )
 
     def test_local_text_link_uses_explicit_utf8_view_without_changing_original(self):
         with tempfile.TemporaryDirectory(dir=ROOT) as temp_dir:
@@ -340,6 +345,7 @@ class SyrianLawsArchivePageTests(unittest.TestCase):
             viewer = (output.parent / unquote(viewer_link)).read_text(encoding="utf-8")
             source_unchanged = source.read_bytes() == original_bytes
 
+        self.assertIn('<span class="category">الفئة: قرار / تعميم إداري</span>', page)
         self.assertIn('charset="utf-8"', viewer)
         self.assertIn(original_text, viewer)
         self.assertIn("فتح الملف النصي الأصلي", viewer)

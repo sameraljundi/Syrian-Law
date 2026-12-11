@@ -692,7 +692,8 @@ def render_html(records: list[dict], output_path: Path = DEFAULT_OUTPUT) -> str:
             f'<div class="meta"><span class="tag">{kind_label}</span>'
             f'<span class="year">{year}</span><span class="source">{source}</span></div>'
             f'<h3 dir="auto">{title}</h3>'
-            f'<p class="entity-basis" dir="auto">التصنيف: {basis}</p>'
+            f'<p class="entity-basis" dir="auto"><span>التصنيف: {basis}</span>'
+            f'<span class="category">الفئة: {html.escape(kind_label)}</span></p>'
             f'<div class="links">{links}</div></article>'
         )
         groups.setdefault(record["entity"], []).append(article)
@@ -733,7 +734,8 @@ input {{ width: min(100%, 30rem); }}
 .meta {{ display: flex; flex-wrap: wrap; gap: .55rem; align-items: center; color: #536575; font-size: .88rem; }}
 .tag {{ color: #163d57; background: #e8f0f5; border-radius: .25rem; padding: .12rem .45rem; font-weight: 700; }}
 .year {{ font-variant-numeric: tabular-nums; }}
-.entity-basis {{ margin: .35rem 0 .65rem; color: #536575; font-size: .85rem; }}
+.entity-basis {{ display: flex; flex-wrap: wrap; align-items: center; gap: .35rem .8rem; margin: .35rem 0 .65rem; color: #536575; font-size: .85rem; }}
+.category {{ display: inline-flex; border-radius: .25rem; padding: .08rem .4rem; color: #163d57; background: #e8f0f5; font-weight: 650; }}
 .links {{ display: flex; flex-wrap: wrap; gap: .6rem 1rem; }}
 .open-link {{ display: inline-block; color: #075e9b; font-weight: 650; overflow-wrap: anywhere; }}
 .open-link:hover {{ color: #003f69; text-decoration-thickness: 2px; }}
