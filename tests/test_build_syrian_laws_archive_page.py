@@ -288,7 +288,7 @@ class SyrianLawsArchivePageTests(unittest.TestCase):
 
     def test_rendered_page_has_grouping_controls_and_relative_local_links(self):
         page = render_html([{
-            "entity": "وزارة العدل",
+            "entity": "الإدارة العامة للصناعة - وزارة الاقتصاد والصناعة السورية",
             "entity_basis": "مذكورة في العنوان",
             "kind": "law",
             "year": "2024",
@@ -304,7 +304,11 @@ class SyrianLawsArchivePageTests(unittest.TestCase):
         self.assertIn('for="search"', page)
         self.assertIn('id="grouping"', page)
         self.assertIn('id="entity-filter"', page)
-        self.assertIn('<option value="وزارة العدل">وزارة العدل</option>', page)
+        self.assertIn(
+            '<option value="الإدارة العامة للصناعة - وزارة الاقتصاد والصناعة السورية">'
+            'الإدارة العامة للصناعة - وزارة الاقتصاد والصناعة السورية</option>',
+            page,
+        )
         self.assertIn('value="entity-year"', page)
         self.assertIn('option value="admin">قرارات وتعاميم إدارية</option>', page)
         self.assertIn('entityFilter.addEventListener("change", update)', page)
@@ -314,7 +318,7 @@ class SyrianLawsArchivePageTests(unittest.TestCase):
         self.assertIn("مذكورة في العنوان", page)
         self.assertIn(
             '<span>التصنيف: مذكورة في العنوان</span>'
-            '<span class="category">الفئة: قانون</span>',
+            '<span>الجهة : الإدارة العامة للصناعة - وزارة الاقتصاد والصناعة السورية</span>',
             page,
         )
 
@@ -345,7 +349,7 @@ class SyrianLawsArchivePageTests(unittest.TestCase):
             viewer = (output.parent / unquote(viewer_link)).read_text(encoding="utf-8")
             source_unchanged = source.read_bytes() == original_bytes
 
-        self.assertIn('<span class="category">الفئة: قرار / تعميم إداري</span>', page)
+        self.assertIn('<span>الجهة : وزارة العدل</span>', page)
         self.assertIn('charset="utf-8"', viewer)
         self.assertIn(original_text, viewer)
         self.assertIn("فتح الملف النصي الأصلي", viewer)
