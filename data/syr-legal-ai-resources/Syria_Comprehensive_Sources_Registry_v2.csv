@@ -1,0 +1,69 @@
+Document_ID,Source_Name,Source_URL,Domain_Primary,Domain_Secondary,Authority_Tier,Original_Language,Original_Authority,Scrape_Status,Translation_Status
+SYR-DOC-0001,Syrian Official Gazette / smart gazette,https://syria-gazette.com/,Uncategorized,Uncategorized,1,Arabic,Official/mirror,Pending,Pending
+SYR-DOC-0002,Syria Report Official Documents,https://odd.syria-report.com/,Uncategorized,Uncategorized,3,Arabic/English,Mirror/index,Pending,Pending
+SYR-DOC-0003,Ministry of Administrative Development legislation,https://dev.moad.gov.sy/legislation,Uncategorized,Uncategorized,1,Arabic,Official ministry,Pending,Pending
+SYR-DOC-0004,Ministry of Administrative Development legislation EN,https://dev.moad.gov.sy/en/legislation,Uncategorized,Uncategorized,1,English,Official ministry,Pending,Pending
+SYR-DOC-0005,Central Bank of Syria legal page,https://www.cb.gov.sy/index.php?page=list&ex=2&dir=laws&lang=2&sorc=1&service=5,Uncategorized,Uncategorized,1,Arabic/English,Official regulator,Pending,Pending
+SYR-DOC-0006,UN Syria publications,https://syria.un.org/en/resources/publications,Uncategorized,Uncategorized,1,English,Official UN,Pending,Pending
+SYR-DOC-0007,UN document portal PDF,https://documents.un.org/doc/undoc/ltd/n24/334/57/pdf/n2433457.pdf,Uncategorized,Uncategorized,1,English,Official UN,Pending,Pending
+SYR-DOC-0008,UNHCR Syria documents,https://data.unhcr.org/en/documents/details/121289,Uncategorized,Uncategorized,1,English,Official UN agency,Pending,Pending
+SYR-DOC-0009,UN strategic framework Syria,https://syria.un.org/sites/default/files/2022-10/UNSF%202022-2024%20English%20Final%20Signed.pdf,Uncategorized,Uncategorized,1,English,Official UN,Pending,Pending
+SYR-DOC-0010,Law Library of Congress Syria guide,https://guides.loc.gov/law-syria,Uncategorized,Uncategorized,1,English,Official research guide,Pending,Pending
+SYR-DOC-0011,LOC legislative guide Syria,https://guides.loc.gov/law-syria/legislative,Uncategorized,Uncategorized,1,English,Official research guide,Pending,Pending
+SYR-DOC-0012,ecoi.net Syria law guide,https://www.ecoi.net/en/countries/syrian-arab-republic/law-guide/,Uncategorized,Uncategorized,3,English,Curated guide,Pending,Pending
+SYR-DOC-0013,ICNL Syria law EN PDF,https://www.icnl.org/wp-content/uploads/Syria_93-1958-En.pdf,Uncategorized,Uncategorized,3,English,NGO library,Pending,Pending
+SYR-DOC-0014,ICNL Syria law AR PDF,https://www.icnl.org/wp-content/uploads/Syria_93-1958-Ar.pdf,Uncategorized,Uncategorized,3,Arabic,NGO library,Pending,Pending
+SYR-DOC-0015,ICNL law record via ecoi.net,https://www.ecoi.net/en/document/1349650.html,Uncategorized,Uncategorized,3,English,Curated index,Pending,Pending
+SYR-DOC-0016,UN treaty body database Syria,https://tbinternet.ohchr.org/_layouts/15/TreatyBodyExternal/countries.aspx?CountryCode=SYR&Lang=EN,Uncategorized,Uncategorized,1,English,Official UN,Pending,Pending
+SYR-DOC-0017,UNSMIS documents Syria,https://peacekeeping.un.org/mission/past/unsmis/documents.shtml,Uncategorized,Uncategorized,1,English,Official UN,Pending,Pending
+SYR-DOC-0018,Security Council Report Syria index,https://www.securitycouncilreport.org/un-documents/syria/,Uncategorized,Uncategorized,3,English,Secondary index,Pending,Pending
+SYR-DOC-0019,UNRIC Syria backgrounder,https://unric.org/en/unric-library-backgrounder-syria/,Uncategorized,Uncategorized,2,English,UN info hub,Pending,Pending
+SYR-DOC-0020,Refworld Syria resolution,https://www.refworld.org/legal/resolution/unga/2013/en/46386,Uncategorized,Uncategorized,2,English,Secondary UN mirror,Pending,Pending
+SYR-DOC-0021,Ministry of Social Affairs and Labour / MOSAL,https://www.mosal.gov.sy/,Sectoral & Labor,Labor & Employment,1,Arabic,official ministry,Pending,Pending
+SYR-DOC-0022,ILO NATLEX Syria Labour Law,https://natlex.ilo.org/dyn/natlex2/r/natlex/fe/details?p3_isn=84492,Sectoral & Labor,Labor & Employment,2,English,international body,Pending,Pending
+SYR-DOC-0023,NRC employment rights guide Syria,https://www.nrc.no/globalassets/pdf/guidelines/guide-to-employment-rights/syria-employment-rights-guide---english.pdf,Sectoral & Labor,Labor & Employment,3,English,NGO/legal aid guide,Pending,Pending
+SYR-DOC-0024,SYRIA.LAW employment law,https://www.syria.law/index.php/legislation/employment-law/,Sectoral & Labor,Labor & Employment,3,English,secondary legal guide,Pending,Pending
+SYR-DOC-0025,ECOLEX labour law 17/2010,https://www.ecolex.org/details/legislation/labour-law-no-172010-lex-faoc222436/,Sectoral & Labor,Labor & Employment,3,English,secondary index,Pending,Pending
+SYR-DOC-0026,Syrian Investment Agency FAQ,https://sia.gov.sy/en/faq/,Economic & Commercial,Investment & FDI,1,English,official agency,Pending,Pending
+SYR-DOC-0027,Syrian Investment Agency new investment law,https://sia.gov.sy/en/faq/what-is-the-new-investment-law-in-the-syrian-arab-republic/,Economic & Commercial,Investment & FDI,1,English,official agency,Pending,Pending
+SYR-DOC-0028,SYRIA.LAW investment laws,https://www.syria.law/index.php/legislation/investment-laws/,Economic & Commercial,Investment & FDI,3,English,secondary legal guide,Pending,Pending
+SYR-DOC-0029,Ministry of Communications telecom law PDF,https://www.moct.gov.sy/sites/default/files/uploadss/TelecomLawEnglish.pdf,Sectoral & Labor,Telecommunications & IP,1,English,official ministry PDF,Pending,Pending
+SYR-DOC-0030,Ministry telecom law PDF variant,https://www.moct.gov.sy/sites/default/files/uploadss/Telecom%20law.pdf,Sectoral & Labor,Telecommunications & IP,1,Arabic/scan,official ministry PDF,Pending,Pending
+SYR-DOC-0031,Telecommunications regulator,https://sytpra.gov.sy/,Sectoral & Labor,Telecommunications & IP,1,Arabic,official regulator,Pending,Pending
+SYR-DOC-0032,CYRILLA telecom law record,https://cyrilla.org/entity/6n34beb9n60cji1ds72i5m6lxr?page=432&file=1518437992207xgusjctxeni4c1mg1fj8xgvi.pdf,Sectoral & Labor,Telecommunications & IP,3,Arabic/English,secondary legal repository,Pending,Pending
+SYR-DOC-0033,UNESCWA ALP legal guide source,https://alp.unescwa.org,Economic & Commercial,Investment & FDI,2,Arabic/English,regional UN body,Pending,Pending
+SYR-DOC-0034,E-Gov Syria portal,https://egov.sy/channels.ar_services/en/7/0/module.page.html,Public & Administrative Law,General State Operations,1,Arabic/English,official portal,Pending,Pending
+SYR-DOC-0035,SYRIA.LAW companies law,https://www.syria.law/index.php/legislation/company-law/,Economic & Commercial,Commercial & Corporate Law,3,English,secondary legal guide,Pending,Pending
+SYR-DOC-0036,Syria Report companies law,https://syria-report.com/legal_database/companies-law/,Economic & Commercial,Commercial & Corporate Law,3,English,secondary index,Pending,Pending
+SYR-DOC-0037,General Commission for Taxes and Fees,https://www.syriantax.gov.sy/,Economic & Commercial,Taxation & Public Finance,1,Arabic,official authority,Pending,Pending
+SYR-DOC-0038,SYRIA.LAW taxation law,https://www.syria.law/index.php/legislation/taxation-law/,Economic & Commercial,Taxation & Public Finance,3,English,secondary legal guide,Pending,Pending
+SYR-DOC-0039,WIPO Lex income tax law,https://www.wipo.int/wipolex/en/legislation/details/20751,Economic & Commercial,Taxation & Public Finance,2,English,international legal database,Pending,Pending
+SYR-DOC-0040,Central Bank legal listings,https://www.cb.gov.sy/index.php?page=list&ex=2&dir=laws&lang=2&sorc=4&service=5,Economic & Commercial,"Banking, Finance & Insurance",1,Arabic/English,official regulator,Pending,Pending
+SYR-DOC-0041,Private banks establishment law,https://sia.gov.sy/userfiles/files/(%20Law%20%20No.%2028-2001%20)Private%20Banks%20Establishment%20in%20Syria.pdf,Economic & Commercial,"Banking, Finance & Insurance",1,English,official/agency PDF,Pending,Pending
+SYR-DOC-0042,U.S. Embassy banking sector guide,https://sy.usembassy.gov/wp-content/uploads/sites/59/2026/05/CA_Investors-Guide-Banking-Sector.pdf,Economic & Commercial,"Banking, Finance & Insurance",3,English,third-party guide,Pending,Pending
+SYR-DOC-0043,SYRIA.LAW finance page,https://www.syria.law/index.php/legislation/finance/,Economic & Commercial,"Banking, Finance & Insurance",3,English,secondary legal guide,Pending,Pending
+SYR-DOC-0044,World Bank Syria report,https://documents1.worldbank.org/curated/en/126971468132270230/pdf/434330WP0Syria10box032736801PUBLIC1.pdf,Sectoral & Labor,"Energy, Nuclear & Environment",2,English,international institution,Pending,Pending
+SYR-DOC-0045,Arbitration act,https://urbanlex.unhabitat.org/laws/syria/arbitration-act-73603,Dispute Resolution,Arbitration & International Law,2,English,international database,Pending,Pending
+SYR-DOC-0046,Syria Arbitration Law PDF,https://www.international-arbitration-attorney.com/wp-content/uploads/2013/07/Syria-Arbitration-Law.pdf,Dispute Resolution,Arbitration & International Law,3,English,secondary legal PDF,Pending,Pending
+SYR-DOC-0047,The New Syrian Arbitration Act,https://www.sayedlaw.com/The%20New%20Syrian%20Arbitration%20Act%20No.%204%20of%202008.pdf,Dispute Resolution,Arbitration & International Law,3,English,secondary legal PDF,Pending,Pending
+SYR-DOC-0048,Arbitration law chapter,https://arbitrationlaw.com/library/syrian-arab-republic-chapter-15-practitioners-guide-arbitration-middle-east-and-north-africa,Dispute Resolution,Arbitration & International Law,3,English,secondary guide,Pending,Pending
+SYR-DOC-0049,Arbitration law page,https://www.aia-adr.com/copy-of-copy-of-copy-of-8,Dispute Resolution,Arbitration & International Law,3,English,secondary guide,Pending,Pending
+SYR-DOC-0050,ASYCUDA portal,http://asycuda.customs.gov.sy/,Economic & Commercial,"Customs, Borders & Trade",1,Arabic,official customs portal,Pending,Pending
+SYR-DOC-0051,WIPO Lex customs law,https://www.wipo.int/wipolex/en/legislation/details/10815,Economic & Commercial,"Customs, Borders & Trade",1,English,official international database,Pending,Pending
+SYR-DOC-0052,EOI India customs overview,https://eoi.gov.in/damascus/?3048?000,Economic & Commercial,"Customs, Borders & Trade",3,English,foreign mission guidance,Pending,Pending
+SYR-DOC-0053,Public procurement law,https://www.syria.law/index.php/legislation/public-procurement-law/,Public & Administrative Law,Administrative Law & Procurement,3,English,secondary legal guide,Pending,Pending
+SYR-DOC-0054,Global public procurement database Syria,https://www.globalpublicprocurementdata.org/gppd/country_profile/SY,Public & Administrative Law,Administrative Law & Procurement,2,English,international database,Pending,Pending
+SYR-DOC-0055,Case law index,https://www.syria.law/index.php/case-law/,Dispute Resolution,Judicial Precedent,3,English,secondary legal guide,Pending,Pending
+SYR-DOC-0056,IPR country guide Syria,https://infoprod.co.il/country/syria2g.htm,Economic & Commercial,Commercial & Corporate Law,3,English,secondary guide,Pending,Pending
+SYR-DOC-0057,Ministry of Economy and Foreign Trade,http://syrecon.gov.sy/,Economic & Commercial,Commercial & Corporate Law,1,Arabic,Official ministry,Pending,Pending
+SYR-DOC-0058,Damascus Securities Exchange (DSE),http://www.dse.sy,Economic & Commercial,"Banking, Finance & Insurance",1,Arabic,Official regulator,Pending,Pending
+SYR-DOC-0059,Ministry of Petroleum and Mineral Resources,http://mompr.gov.sy,Sectoral & Labor,"Energy, Nuclear & Environment",1,Arabic,Official ministry,Pending,Pending
+SYR-DOC-0060,Ministry of Public Works and Housing,http://mopwh.gov.sy,Public & Administrative Law,Administrative Law & Procurement,1,Arabic,Official ministry,Pending,Pending
+SYR-DOC-0061,Syrian Business Network (SBN),https://sbnsyria.com/,Economic & Commercial,Investment & FDI,3,English,Secondary index,Pending,Pending
+SYR-DOC-0062,Combating Money Laundering and Terrorism Financing Commission,http://www.cmlc.gov.sy,Economic & Commercial,"Banking, Finance & Insurance",1,Arabic,Official agency,Pending,Pending
+SYR-DOC-0063,Illicit Gains & Anti-Corruption Commission,http://www.igcc.gov.sy,Criminal & Penal,Penal Code & Procedure,1,Arabic,Official agency,Pending,Pending
+SYR-DOC-0064,Syria Justice & Accountability Centre (SJAC),https://syriaaccountability.org/,Dispute Resolution,Arbitration & International Law,3,English,NGO library,Pending,Pending
+SYR-DOC-0065,Atomic Energy Commission of Syria (AECS),http://www.aec.org.sy,Sectoral & Labor,"Energy, Nuclear & Environment",1,Arabic,Official agency,Pending,Pending
+SYR-DOC-0066,Ministry of Agriculture and Agrarian Reform,http://www.moaar.gov.sy/,Sectoral & Labor,"Energy, Nuclear & Environment",1,Arabic,Official ministry,Pending,Pending
+SYR-DOC-0067,Ministry of Health / Pharmaceutical Regulations,http://www.moh.gov.sy,Public & Administrative Law,Administrative Law & Procurement,1,Arabic,Official ministry,Pending,Pending
+SYR-DOC-0068,Syrian Insurance Supervisory Commission (SISC),https://www.sisc.sy,Economic & Commercial,"Banking, Finance & Insurance",1,Arabic,Official regulator,Pending,Pending

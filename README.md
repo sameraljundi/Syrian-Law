@@ -52,6 +52,92 @@ Use `python3` or `./venv/bin/python` if `python` is not on PATH.
 | `utility/scraper_entities.py` | Archive entities | — | `syrian_memory_entities_output/` | flat `images/` + `results.json` |
 | `utility/scraper_figures.py` | Archive figures | — | `syrian_memory_figures_output/` | flat `images/` + `results.json` |
 
+### Official government laws and documents
+
+`utility/scraper_gov_laws.py` reads official website links and external entity
+sites listed in the Syrian Zone directory, follows public links on those sites,
+and creates a single searchable
+HTML index of legal pages and linked files (laws, decrees, decisions, circulars,
+administrative orders, regulations, and related materials). Arabic/English
+versions are paired when the page titles or URLs expose the same document
+number and year.
+
+```bash
+python3 utility/scraper_gov_laws.py
+```
+
+By default, the index is written to `government_laws.html`. The crawler
+honors available `robots.txt` rules, stays on each official site's domain, and
+checks at most 12 pages per site. Use `--max-pages-per-entity` to raise that
+limit, `--max-entities` for a small test run, or `--output` to choose another
+HTML path. This is a link index, not a legal-text archive; pages inaccessible
+to the crawler or not linked from visited pages will not appear.
+
+To create a separate English-language law and legal-reference page, run:
+
+```bash
+python3 utility/build_english_laws_page.py
+```
+
+This writes `government_laws_english.html`. Government links are grouped by
+entity. It also includes English law-related links from the v2 source registry,
+secondary legal-reference sites such as SYRIA.LAW, and local SYRIA.LAW PDFs
+when available. Cross-government references are kept separate from government
+issuers and labeled by publisher/authority. Use `--input`, `--registry`,
+`--syria-law-pdfs`, or `--output` to select different sources or output paths.
+
+To build a combined archive index for the historical Syrian law PDFs and the
+Syrian Memory law/decree records and 2025–2026 administrative decisions and
+circulars, run:
+
+```bash
+python3 utility/build_syrian_laws_archive_page.py
+```
+
+This writes `syrian_laws_archive.html`, with search, an entity-name filter, and
+grouping by government entity, year, or entity and year, plus a type filter for
+laws, decrees, and administrative records. Historical PDF links are local;
+Syrian Memory records link to their archive page and any matching local text,
+image, or PDF files.
+Local text links open generated HTML reading views with an explicit UTF-8
+charset; the original `.txt` files remain unchanged and accessible from each
+view.
+The Syrian Memory issuer is taken from its metadata. Historical entity
+attribution uses explicit names from titles, ministry/minister fields found in
+historical PDF text when `pdftotext` is available, and conservative subject
+inference. Amendments may inherit the entity only when a cited law or decree
+uniquely matches a categorized record. Each record is labeled as explicit,
+text-derived, title-inferred, reference-inferred, or unidentified. Years not
+present in the record title or
+reliable date metadata remain unknown. Only admin records dated 2025 or 2026
+are included; the admin `pre-new-state/` archive is excluded. Use
+`--older-archive`, `--memory-archive`, `--admin-archive`, or `--output` to
+select different input directories or output path. Clear Arabic spelling and
+official-name variants are grouped under a canonical label; related but
+distinct entities, such as the economy/trade and economy/industry ministries,
+remain separate.
+
+### Registry-based legal document downloads
+
+`data/syr-legal-ai-resources/scrape_and_download.py` crawls the v2 source
+registry and saves discovered laws and related legal documents from primary
+government and intergovernmental hosts. Secondary sources are crawled for
+discovery but their hosted files are not downloaded. The collector respects
+available `robots.txt` rules, stays within each source site when crawling, and
+limits requests to 8 pages per source by default.
+
+Install `requests` and `beautifulsoup4`, then run from the repository root:
+
+```bash
+python3 data/syr-legal-ai-resources/scrape_and_download.py
+```
+
+Downloads, a JSON manifest, and a per-source CSV status report are written to
+`data/syr-legal-ai-resources/downloaded_laws/`. The report retains each
+registered URL and records any current official replacement URL used by the
+collector. Use `--max-sources N` and `--max-pages-per-source N` for smaller
+runs; discovered documents are not automatically translated.
+
 Search URLs (no date filter = full catalog for that type):
 
 - Decrees/laws: https://syrianmemory.org/archive/documents/search?documentsTypes=b2be90be-58ac-47e0-8b9f-581f0c8f8038&sort=updatedAt_desc&pageSize=100

@@ -1,0 +1,167 @@
+domain,domain,subdomain,subdomain,source_name,source_name,url,url,language,language,priority,priority,authority,authority,officiality_tier,authority_category,translation_status,crawl_priority,content_type,citation,citation,source_file
+,,,,Syrian Official Gazette / smart gazette,,https://syria-gazette.com/,,Arabic,,,,Official/mirror,,,,,,,web:17,,syria_source_registry_template.csv
+,,,,Syria Report Official Documents,,https://odd.syria-report.com/,,Arabic/English,,,,Mirror/index,,,,,,,web:19,,syria_source_registry_template.csv
+,,,,Ministry of Administrative Development legislation,,https://dev.moad.gov.sy/legislation,,Arabic,,,,Official ministry,,,,,,,web:37,,syria_source_registry_template.csv
+,,,,Ministry of Administrative Development legislation EN,,https://dev.moad.gov.sy/en/legislation,,English,,,,Official ministry,,,,,,,web:28,,syria_source_registry_template.csv
+,,,,Central Bank of Syria legal page,,https://www.cb.gov.sy/index.php?page=list&ex=2&dir=laws&lang=2&sorc=1&service=5,,Arabic/English,,,,Official regulator,,,,,,,web:38,,syria_source_registry_template.csv
+,,,,UN Syria publications,,https://syria.un.org/en/resources/publications,,English,,,,Official UN,,,,,,,web:7,,syria_source_registry_template.csv
+,,,,UN document portal PDF,,https://documents.un.org/doc/undoc/ltd/n24/334/57/pdf/n2433457.pdf,,English,,,,Official UN,,,,,,,web:20,,syria_source_registry_template.csv
+,,,,UNHCR Syria documents,,https://data.unhcr.org/en/documents/details/121289,,English,,,,Official UN agency,,,,,,,web:41,,syria_source_registry_template.csv
+,,,,UN strategic framework Syria,,https://syria.un.org/sites/default/files/2022-10/UNSF%202022-2024%20English%20Final%20Signed.pdf,,English,,,,Official UN,,,,,,,web:42,,syria_source_registry_template.csv
+,,,,Law Library of Congress Syria guide,,https://guides.loc.gov/law-syria,,English,,,,Official research guide,,,,,,,web:40,,syria_source_registry_template.csv
+,,,,LOC legislative guide Syria,,https://guides.loc.gov/law-syria/legislative,,English,,,,Official research guide,,,,,,,web:44,,syria_source_registry_template.csv
+,,,,ecoi.net Syria law guide,,https://www.ecoi.net/en/countries/syrian-arab-republic/law-guide/,,English,,,,Curated guide,,,,,,,web:4,,syria_source_registry_template.csv
+,,,,ICNL Syria law EN PDF,,https://www.icnl.org/wp-content/uploads/Syria_93-1958-En.pdf,,English,,,,NGO library,,,,,,,web:43,,syria_source_registry_template.csv
+,,,,ICNL Syria law AR PDF,,https://www.icnl.org/wp-content/uploads/Syria_93-1958-Ar.pdf,,Arabic,,,,NGO library,,,,,,,web:48,,syria_source_registry_template.csv
+,,,,ICNL law record via ecoi.net,,https://www.ecoi.net/en/document/1349650.html,,English,,,,Curated index,,,,,,,web:49,,syria_source_registry_template.csv
+,,,,UN treaty body database Syria,,https://tbinternet.ohchr.org/_layouts/15/TreatyBodyExternal/countries.aspx?CountryCode=SYR&Lang=EN,,English,,,,Official UN,,,,,,,web:25,,syria_source_registry_template.csv
+,,,,UNSMIS documents Syria,,https://peacekeeping.un.org/mission/past/unsmis/documents.shtml,,English,,,,Official UN,,,,,,,web:24,,syria_source_registry_template.csv
+,,,,Security Council Report Syria index,,https://www.securitycouncilreport.org/un-documents/syria/,,English,,,,Secondary index,,,,,,,web:13,,syria_source_registry_template.csv
+,,,,UNRIC Syria backgrounder,,https://unric.org/en/unric-library-backgrounder-syria/,,English,,,,UN info hub,,,,,,,web:12,,syria_source_registry_template.csv
+,,,,Refworld Syria resolution,,https://www.refworld.org/legal/resolution/unga/2013/en/46386,,English,,,,Secondary UN mirror,,,,,,,web:18,,syria_source_registry_template.csv
+Labor,,,,Ministry of Social Affairs and Labour / MOSAL,,https://www.mosal.gov.sy/,,Arabic,,,,official ministry,,,,,,,web:58,,syria_industry_source_registry.csv
+Labor,,,,ILO NATLEX Syria Labour Law,,https://natlex.ilo.org/dyn/natlex2/r/natlex/fe/details?p3_isn=84492,,English,,,,international body,,,,,,,web:65,,syria_industry_source_registry.csv
+Labor,,,,NRC employment rights guide Syria,,https://www.nrc.no/globalassets/pdf/guidelines/guide-to-employment-rights/syria-employment-rights-guide---english.pdf,,English,,,,NGO/legal aid guide,,,,,,,web:62,,syria_industry_source_registry.csv
+Labor,,,,SYRIA.LAW employment law,,https://www.syria.law/index.php/legislation/employment-law/,,English,,,,secondary legal guide,,,,,,,web:54,,syria_industry_source_registry.csv
+Labor,,,,ECOLEX labour law 17/2010,,https://www.ecolex.org/details/legislation/labour-law-no-172010-lex-faoc222436/,,English,,,,secondary index,,,,,,,web:60,,syria_industry_source_registry.csv
+Investment,,,,Syrian Investment Agency FAQ,,https://sia.gov.sy/en/faq/,,English,,,,official agency,,,,,,,web:52,,syria_industry_source_registry.csv
+Investment,,,,Syrian Investment Agency new investment law,,https://sia.gov.sy/en/faq/what-is-the-new-investment-law-in-the-syrian-arab-republic/,,English,,,,official agency,,,,,,,web:64,,syria_industry_source_registry.csv
+Investment,,,,SYRIA.LAW investment laws,,https://www.syria.law/index.php/legislation/investment-laws/,,English,,,,secondary legal guide,,,,,,,web:53,,syria_industry_source_registry.csv
+Telecom,,,,Ministry of Communications telecom law PDF,,https://www.moct.gov.sy/sites/default/files/uploadss/TelecomLawEnglish.pdf,,English,,,,official ministry PDF,,,,,,,web:51,,syria_industry_source_registry.csv
+Telecom,,,,Ministry telecom law PDF variant,,https://www.moct.gov.sy/sites/default/files/uploadss/Telecom%20law.pdf,,Arabic/scan,,,,official ministry PDF,,,,,,,web:63,,syria_industry_source_registry.csv
+Telecom,,,,Telecommunications regulator,,https://sytpra.gov.sy/,,Arabic,,,,official regulator,,,,,,,web:57,,syria_industry_source_registry.csv
+Telecom,,,,CYRILLA telecom law record,,https://cyrilla.org/entity/6n34beb9n60cji1ds72i5m6lxr?page=432&file=1518437992207xgusjctxeni4c1mg1fj8xgvi.pdf,,Arabic/English,,,,secondary legal repository,,,,,,,web:59,,syria_industry_source_registry.csv
+Foreign investment,,,,Syrian Investment Agency,,https://sia.gov.sy/en/faq/,,English,,,,official agency,,,,,,,web:52,,syria_industry_source_registry.csv
+Foreign investment,,,,UNESCWA ALP legal guide source,,https://alp.unescwa.org,,Arabic/English,,,,regional UN body,,,,,,,web:60,,syria_industry_source_registry.csv
+General,,,,E-Gov Syria portal,,https://egov.sy/channels.ar_services/en/7/0/module.page.html,,Arabic/English,,,,official portal,,,,,,,web:61,,syria_industry_source_registry.csv
+Companies,,,,SYRIA.LAW companies law,,https://www.syria.law/index.php/legislation/company-law/,,English,,,,secondary legal guide,,,,,,,web:67,,syria_master_registry_expanded.csv
+Companies,,,,Syria Report companies law,,https://syria-report.com/legal_database/companies-law/,,English,,,,secondary index,,,,,,,web:69,,syria_master_registry_expanded.csv
+Tax,,,,General Commission for Taxes and Fees,,https://www.syriantax.gov.sy/,,Arabic,,,,official authority,,,,,,,web:74,,syria_master_registry_expanded.csv
+Tax,,,,SYRIA.LAW taxation law,,https://www.syria.law/index.php/legislation/taxation-law/,,English,,,,secondary legal guide,,,,,,,web:79,,syria_master_registry_expanded.csv
+Tax,,,,WIPO Lex income tax law,,https://www.wipo.int/wipolex/en/legislation/details/20751,,English,,,,international legal database,,,,,,,web:76,,syria_master_registry_expanded.csv
+Banking,,,,Central Bank legal listings,,https://www.cb.gov.sy/index.php?page=list&ex=2&dir=laws&lang=2&sorc=4&service=5,,Arabic/English,,,,official regulator,,,,,,,web:70,,syria_master_registry_expanded.csv
+Banking,,,,Private banks establishment law,,https://sia.gov.sy/userfiles/files/(%20Law%20%20No.%2028-2001%20)Private%20Banks%20Establishment%20in%20Syria.pdf,,English,,,,official/agency PDF,,,,,,,web:73,,syria_master_registry_expanded.csv
+Banking,,,,U.S. Embassy banking sector guide,,https://sy.usembassy.gov/wp-content/uploads/sites/59/2026/05/CA_Investors-Guide-Banking-Sector.pdf,,English,,,,third-party guide,,,,,,,web:77,,syria_master_registry_expanded.csv
+Insurance,,,,SYRIA.LAW finance page,,https://www.syria.law/index.php/legislation/finance/,,English,,,,secondary legal guide,,,,,,,web:72,,syria_master_registry_expanded.csv
+Environment,,,,World Bank Syria report,,https://documents1.worldbank.org/curated/en/126971468132270230/pdf/434330WP0Syria10box032736801PUBLIC1.pdf,,English,,,,international institution,,,,,,,web:81,,syria_master_registry_expanded.csv
+Telecom/sector,,,,Telecommunication law English PDF,,https://www.moct.gov.sy/sites/default/files/uploadss/TelecomLawEnglish.pdf,,English,,,,official ministry PDF,,,,,,,web:51,,syria_master_registry_expanded.csv
+Labor,,,,ILO NATLEX Labour Law 17/2010,,https://natlex.ilo.org/dyn/natlex2/r/natlex/fe/details?p3_isn=84492,,English,,,,international body,,,,,,,web:65,,syria_master_registry_expanded.csv
+Civil,,Civil code,,,,https://www.syria.law/index.php/legislation/,,English,,core,,secondary legal guide,,,,,,,web:87,,syria_domain_seed_registry.csv
+Commercial,,Commercial law,,,,https://www.syria.law/index.php/legislation/,,English,,core,,secondary legal guide,,,,,,,web:87,,syria_domain_seed_registry.csv
+Company,,Company law,,,,https://www.syria.law/index.php/legislation/company-law/,,English,,core,,secondary legal guide,,,,,,,web:67,,syria_domain_seed_registry.csv
+Courts,,Court system,,,,https://www.syria.law/index.php/overview-syrian-court-system/,,English,,core,,secondary legal guide,,,,,,,web:88,,syria_domain_seed_registry.csv
+Courts,,Court system,,,,https://www.syria.law/index.php/legislation/court-system/,,English,,core,,secondary legal guide,,,,,,,web:91,,syria_domain_seed_registry.csv
+Criminal,,Criminal law,,,,https://www.syria.law/index.php/legislation/criminal-law/,,English,,core,,secondary legal guide,,,,,,,web:100,,syria_domain_seed_registry.csv
+Labor,,Employment law,,,,https://www.syria.law/index.php/legislation/employment-law/,,English,,core,,secondary legal guide,,,,,,,web:54,,syria_domain_seed_registry.csv
+Family,,Family law,,,,https://www.syria.law/index.php/legislation/family-law/,,English,,core,,secondary legal guide,,,,,,,web:99,,syria_domain_seed_registry.csv
+Finance,,Finance law,,,,https://www.syria.law/index.php/legislation/finance/,,English,,sector,,secondary legal guide,,,,,,,web:72,,syria_domain_seed_registry.csv
+Insurance,,Insurance law,,,,https://www.syria.law/index.php/legislation/finance/,,English,,sector,,secondary legal guide,,,,,,,web:72,,syria_domain_seed_registry.csv
+IP,,Copyright/IP,,,,https://www.wipo.int/en/web/country-profiles/SY,,English,,core,,official international body,,,,,,,web:101,,syria_domain_seed_registry.csv
+IP,,WIPO directory Syria,,,,https://www.wipo.int/directory/en/details.jsp?country_code=SY,,English,,core,,official international body,,,,,,,web:110,,syria_domain_seed_registry.csv
+IP,,SPO Syria,,,,http://www.spo.gov.sy/en/,,English,,core,,official national office,,,,,,,web:98,,syria_domain_seed_registry.csv
+IP,,MOC copyright services,,,,https://moc.gov.sy/contact-us/services,,Arabic/English,,core,,official ministry,,,,,,,web:106,,syria_domain_seed_registry.csv
+Investment,,Investment laws,,,,https://www.syria.law/index.php/legislation/investment-laws/,,English,,core,,secondary legal guide,,,,,,,web:53,,syria_domain_seed_registry.csv
+Nationality,,Nationality/civil status,,,,https://www.syria.law/index.php/legislation/family-law/,,English,,core,,secondary legal guide,,,,,,,web:99,,syria_domain_seed_registry.csv
+Tax,,Taxation law,,,,https://www.syria.law/index.php/legislation/taxation-law/,,English,,core,,secondary legal guide,,,,,,,web:79,,syria_domain_seed_registry.csv
+Tax,,Tax authority,,,,https://www.syriantax.gov.sy/,,Arabic,,core,,official authority,,,,,,,web:74,,syria_domain_seed_registry.csv
+Banking,,Banking law,,,,https://www.cb.gov.sy/index.php?page=list&ex=2&dir=laws&lang=2&sorc=4&service=5,,Arabic/English,,core,,official regulator,,,,,,,web:70,,syria_domain_seed_registry.csv
+Telecom,,Telecom law,,,,https://www.moct.gov.sy/sites/default/files/uploadss/TelecomLawEnglish.pdf,,English,,sector,,official ministry PDF,,,,,,,web:51,,syria_domain_seed_registry.csv
+Telecom,,Telecom regulator,,,,https://sytpra.gov.sy/,,Arabic,,sector,,official regulator,,,,,,,web:57,,syria_domain_seed_registry.csv
+Energy,,Environment/energy,,,,https://www.syria.law/index.php/legislation/,,English,,sector,,secondary legal guide,,,,,,,web:87,,syria_domain_seed_registry.csv
+Public admin,,Administrative law,,,,https://dev.moad.gov.sy/legislation,,Arabic,,core,,official ministry,,,,,,,web:37,,syria_domain_seed_registry.csv
+General,,Law guide Syria,,,,https://guides.loc.gov/law-syria,,English,,core,,official research guide,,,,,,,web:40,,syria_domain_seed_registry.csv
+Arbitration,,,,Arbitration act,,https://urbanlex.unhabitat.org/laws/syria/arbitration-act-73603,,English,,core,,international database,,,,,,,web:113,,syria_additional_domains_registry.csv
+Arbitration,,,,Syria Arbitration Law PDF,,https://www.international-arbitration-attorney.com/wp-content/uploads/2013/07/Syria-Arbitration-Law.pdf,,English,,core,,secondary legal PDF,,,,,,,web:112,,syria_additional_domains_registry.csv
+Arbitration,,,,The New Syrian Arbitration Act,,https://www.sayedlaw.com/The%20New%20Syrian%20Arbitration%20Act%20No.%204%20of%202008.pdf,,English,,core,,secondary legal PDF,,,,,,,web:115,,syria_additional_domains_registry.csv
+Arbitration,,,,Arbitration law chapter,,https://arbitrationlaw.com/library/syrian-arab-republic-chapter-15-practitioners-guide-arbitration-middle-east-and-north-africa,,English,,core,,secondary guide,,,,,,,web:125,,syria_additional_domains_registry.csv
+Arbitration,,,,Arbitration law page,,https://www.aia-adr.com/copy-of-copy-of-copy-of-8,,English,,core,,secondary guide,,,,,,,web:119,,syria_additional_domains_registry.csv
+Customs,,,,ASYCUDA portal,,http://asycuda.customs.gov.sy/,,Arabic,,sector,,official customs portal,,,,,,,web:116,,syria_additional_domains_registry.csv
+Customs,,,,WIPO Lex customs law,,https://www.wipo.int/wipolex/en/legislation/details/10815,,English,,sector,,official international database,,,,,,,web:118,,syria_additional_domains_registry.csv
+Customs,,,,EOI India customs overview,,https://eoi.gov.in/damascus/?3048?000,,English,,sector,,foreign mission guidance,,,,,,,web:123,,syria_additional_domains_registry.csv
+Procurement,,,,Public procurement law,,https://www.syria.law/index.php/legislation/public-procurement-law/,,English,,sector,,secondary legal guide,,,,,,,web:117,,syria_additional_domains_registry.csv
+Procurement,,,,Global public procurement database Syria,,https://www.globalpublicprocurementdata.org/gppd/country_profile/SY,,English,,sector,,international database,,,,,,,web:114,,syria_additional_domains_registry.csv
+Case law,,,,Case law index,,https://www.syria.law/index.php/case-law/,,English,,core,,secondary legal guide,,,,,,,web:121,,syria_additional_domains_registry.csv
+Commercial,,,,IPR country guide Syria,,https://infoprod.co.il/country/syria2g.htm,,English,,supporting,,secondary guide,,,,,,,web:124,,syria_additional_domains_registry.csv
+,,,,,Syrian Official Gazette / smart gazette,,https://syria-gazette.com/,,Arabic,,,,Official/mirror,,,,,,,web:17,syria_master_merged_registry.csv
+,,,,,Syria Report Official Documents,,https://odd.syria-report.com/,,Arabic/English,,,,Mirror/index,,,,,,,web:19,syria_master_merged_registry.csv
+,,,,,Ministry of Administrative Development legislation,,https://dev.moad.gov.sy/legislation,,Arabic,,,,Official ministry,,,,,,,web:37,syria_master_merged_registry.csv
+,,,,,Ministry of Administrative Development legislation EN,,https://dev.moad.gov.sy/en/legislation,,English,,,,Official ministry,,,,,,,web:28,syria_master_merged_registry.csv
+,,,,,Central Bank of Syria legal page,,https://www.cb.gov.sy/index.php?page=list&ex=2&dir=laws&lang=2&sorc=1&service=5,,Arabic/English,,,,Official regulator,,,,,,,web:38,syria_master_merged_registry.csv
+,,,,,UN Syria publications,,https://syria.un.org/en/resources/publications,,English,,,,Official UN,,,,,,,web:7,syria_master_merged_registry.csv
+,,,,,UN document portal PDF,,https://documents.un.org/doc/undoc/ltd/n24/334/57/pdf/n2433457.pdf,,English,,,,Official UN,,,,,,,web:20,syria_master_merged_registry.csv
+,,,,,UNHCR Syria documents,,https://data.unhcr.org/en/documents/details/121289,,English,,,,Official UN agency,,,,,,,web:41,syria_master_merged_registry.csv
+,,,,,UN strategic framework Syria,,https://syria.un.org/sites/default/files/2022-10/UNSF%202022-2024%20English%20Final%20Signed.pdf,,English,,,,Official UN,,,,,,,web:42,syria_master_merged_registry.csv
+,,,,,Law Library of Congress Syria guide,,https://guides.loc.gov/law-syria,,English,,,,Official research guide,,,,,,,web:40,syria_master_merged_registry.csv
+,,,,,LOC legislative guide Syria,,https://guides.loc.gov/law-syria/legislative,,English,,,,Official research guide,,,,,,,web:44,syria_master_merged_registry.csv
+,,,,,ecoi.net Syria law guide,,https://www.ecoi.net/en/countries/syrian-arab-republic/law-guide/,,English,,,,Curated guide,,,,,,,web:4,syria_master_merged_registry.csv
+,,,,,ICNL Syria law EN PDF,,https://www.icnl.org/wp-content/uploads/Syria_93-1958-En.pdf,,English,,,,NGO library,,,,,,,web:43,syria_master_merged_registry.csv
+,,,,,ICNL Syria law AR PDF,,https://www.icnl.org/wp-content/uploads/Syria_93-1958-Ar.pdf,,Arabic,,,,NGO library,,,,,,,web:48,syria_master_merged_registry.csv
+,,,,,ICNL law record via ecoi.net,,https://www.ecoi.net/en/document/1349650.html,,English,,,,Curated index,,,,,,,web:49,syria_master_merged_registry.csv
+,,,,,UN treaty body database Syria,,https://tbinternet.ohchr.org/_layouts/15/TreatyBodyExternal/countries.aspx?CountryCode=SYR&Lang=EN,,English,,,,Official UN,,,,,,,web:25,syria_master_merged_registry.csv
+,,,,,UNSMIS documents Syria,,https://peacekeeping.un.org/mission/past/unsmis/documents.shtml,,English,,,,Official UN,,,,,,,web:24,syria_master_merged_registry.csv
+,,,,,Security Council Report Syria index,,https://www.securitycouncilreport.org/un-documents/syria/,,English,,,,Secondary index,,,,,,,web:13,syria_master_merged_registry.csv
+,,,,,UNRIC Syria backgrounder,,https://unric.org/en/unric-library-backgrounder-syria/,,English,,,,UN info hub,,,,,,,web:12,syria_master_merged_registry.csv
+,,,,,Refworld Syria resolution,,https://www.refworld.org/legal/resolution/unga/2013/en/46386,,English,,,,Secondary UN mirror,,,,,,,web:18,syria_master_merged_registry.csv
+,Labor,,,,Ministry of Social Affairs and Labour / MOSAL,,https://www.mosal.gov.sy/,,Arabic,,,,official ministry,,,,,,,web:58,syria_master_merged_registry.csv
+,Labor,,,,ILO NATLEX Syria Labour Law,,https://natlex.ilo.org/dyn/natlex2/r/natlex/fe/details?p3_isn=84492,,English,,,,international body,,,,,,,web:65,syria_master_merged_registry.csv
+,Labor,,,,NRC employment rights guide Syria,,https://www.nrc.no/globalassets/pdf/guidelines/guide-to-employment-rights/syria-employment-rights-guide---english.pdf,,English,,,,NGO/legal aid guide,,,,,,,web:62,syria_master_merged_registry.csv
+,Labor,,,,SYRIA.LAW employment law,,https://www.syria.law/index.php/legislation/employment-law/,,English,,,,secondary legal guide,,,,,,,web:54,syria_master_merged_registry.csv
+,Labor,,,,ECOLEX labour law 17/2010,,https://www.ecolex.org/details/legislation/labour-law-no-172010-lex-faoc222436/,,English,,,,secondary index,,,,,,,web:60,syria_master_merged_registry.csv
+,Investment,,,,Syrian Investment Agency FAQ,,https://sia.gov.sy/en/faq/,,English,,,,official agency,,,,,,,web:52,syria_master_merged_registry.csv
+,Investment,,,,Syrian Investment Agency new investment law,,https://sia.gov.sy/en/faq/what-is-the-new-investment-law-in-the-syrian-arab-republic/,,English,,,,official agency,,,,,,,web:64,syria_master_merged_registry.csv
+,Investment,,,,SYRIA.LAW investment laws,,https://www.syria.law/index.php/legislation/investment-laws/,,English,,,,secondary legal guide,,,,,,,web:53,syria_master_merged_registry.csv
+,Telecom,,,,Ministry of Communications telecom law PDF,,https://www.moct.gov.sy/sites/default/files/uploadss/TelecomLawEnglish.pdf,,English,,,,official ministry PDF,,,,,,,web:51,syria_master_merged_registry.csv
+,Telecom,,,,Ministry telecom law PDF variant,,https://www.moct.gov.sy/sites/default/files/uploadss/Telecom%20law.pdf,,Arabic/scan,,,,official ministry PDF,,,,,,,web:63,syria_master_merged_registry.csv
+,Telecom,,,,Telecommunications regulator,,https://sytpra.gov.sy/,,Arabic,,,,official regulator,,,,,,,web:57,syria_master_merged_registry.csv
+,Telecom,,,,CYRILLA telecom law record,,https://cyrilla.org/entity/6n34beb9n60cji1ds72i5m6lxr?page=432&file=1518437992207xgusjctxeni4c1mg1fj8xgvi.pdf,,Arabic/English,,,,secondary legal repository,,,,,,,web:59,syria_master_merged_registry.csv
+,Foreign investment,,,,Syrian Investment Agency,,https://sia.gov.sy/en/faq/,,English,,,,official agency,,,,,,,web:52,syria_master_merged_registry.csv
+,Foreign investment,,,,UNESCWA ALP legal guide source,,https://alp.unescwa.org,,Arabic/English,,,,regional UN body,,,,,,,web:60,syria_master_merged_registry.csv
+,General,,,,E-Gov Syria portal,,https://egov.sy/channels.ar_services/en/7/0/module.page.html,,Arabic/English,,,,official portal,,,,,,,web:61,syria_master_merged_registry.csv
+,Companies,,,,SYRIA.LAW companies law,,https://www.syria.law/index.php/legislation/company-law/,,English,,,,secondary legal guide,,,,,,,web:67,syria_master_merged_registry.csv
+,Companies,,,,Syria Report companies law,,https://syria-report.com/legal_database/companies-law/,,English,,,,secondary index,,,,,,,web:69,syria_master_merged_registry.csv
+,Tax,,,,General Commission for Taxes and Fees,,https://www.syriantax.gov.sy/,,Arabic,,,,official authority,,,,,,,web:74,syria_master_merged_registry.csv
+,Tax,,,,SYRIA.LAW taxation law,,https://www.syria.law/index.php/legislation/taxation-law/,,English,,,,secondary legal guide,,,,,,,web:79,syria_master_merged_registry.csv
+,Tax,,,,WIPO Lex income tax law,,https://www.wipo.int/wipolex/en/legislation/details/20751,,English,,,,international legal database,,,,,,,web:76,syria_master_merged_registry.csv
+,Banking,,,,Central Bank legal listings,,https://www.cb.gov.sy/index.php?page=list&ex=2&dir=laws&lang=2&sorc=4&service=5,,Arabic/English,,,,official regulator,,,,,,,web:70,syria_master_merged_registry.csv
+,Banking,,,,Private banks establishment law,,https://sia.gov.sy/userfiles/files/(%20Law%20%20No.%2028-2001%20)Private%20Banks%20Establishment%20in%20Syria.pdf,,English,,,,official/agency PDF,,,,,,,web:73,syria_master_merged_registry.csv
+,Banking,,,,U.S. Embassy banking sector guide,,https://sy.usembassy.gov/wp-content/uploads/sites/59/2026/05/CA_Investors-Guide-Banking-Sector.pdf,,English,,,,third-party guide,,,,,,,web:77,syria_master_merged_registry.csv
+,Insurance,,,,SYRIA.LAW finance page,,https://www.syria.law/index.php/legislation/finance/,,English,,,,secondary legal guide,,,,,,,web:72,syria_master_merged_registry.csv
+,Environment,,,,World Bank Syria report,,https://documents1.worldbank.org/curated/en/126971468132270230/pdf/434330WP0Syria10box032736801PUBLIC1.pdf,,English,,,,international institution,,,,,,,web:81,syria_master_merged_registry.csv
+,Telecom/sector,,,,Telecommunication law English PDF,,https://www.moct.gov.sy/sites/default/files/uploadss/TelecomLawEnglish.pdf,,English,,,,official ministry PDF,,,,,,,web:51,syria_master_merged_registry.csv
+,Labor,,,,ILO NATLEX Labour Law 17/2010,,https://natlex.ilo.org/dyn/natlex2/r/natlex/fe/details?p3_isn=84492,,English,,,,international body,,,,,,,web:65,syria_master_merged_registry.csv
+,Civil,,Civil code,,,,https://www.syria.law/index.php/legislation/,,English,,core,,secondary legal guide,,,,,,,web:87,syria_master_merged_registry.csv
+,Commercial,,Commercial law,,,,https://www.syria.law/index.php/legislation/,,English,,core,,secondary legal guide,,,,,,,web:87,syria_master_merged_registry.csv
+,Company,,Company law,,,,https://www.syria.law/index.php/legislation/company-law/,,English,,core,,secondary legal guide,,,,,,,web:67,syria_master_merged_registry.csv
+,Courts,,Court system,,,,https://www.syria.law/index.php/overview-syrian-court-system/,,English,,core,,secondary legal guide,,,,,,,web:88,syria_master_merged_registry.csv
+,Courts,,Court system,,,,https://www.syria.law/index.php/legislation/court-system/,,English,,core,,secondary legal guide,,,,,,,web:91,syria_master_merged_registry.csv
+,Criminal,,Criminal law,,,,https://www.syria.law/index.php/legislation/criminal-law/,,English,,core,,secondary legal guide,,,,,,,web:100,syria_master_merged_registry.csv
+,Labor,,Employment law,,,,https://www.syria.law/index.php/legislation/employment-law/,,English,,core,,secondary legal guide,,,,,,,web:54,syria_master_merged_registry.csv
+,Family,,Family law,,,,https://www.syria.law/index.php/legislation/family-law/,,English,,core,,secondary legal guide,,,,,,,web:99,syria_master_merged_registry.csv
+,Finance,,Finance law,,,,https://www.syria.law/index.php/legislation/finance/,,English,,sector,,secondary legal guide,,,,,,,web:72,syria_master_merged_registry.csv
+,Insurance,,Insurance law,,,,https://www.syria.law/index.php/legislation/finance/,,English,,sector,,secondary legal guide,,,,,,,web:72,syria_master_merged_registry.csv
+,IP,,Copyright/IP,,,,https://www.wipo.int/en/web/country-profiles/SY,,English,,core,,official international body,,,,,,,web:101,syria_master_merged_registry.csv
+,IP,,WIPO directory Syria,,,,https://www.wipo.int/directory/en/details.jsp?country_code=SY,,English,,core,,official international body,,,,,,,web:110,syria_master_merged_registry.csv
+,IP,,SPO Syria,,,,http://www.spo.gov.sy/en/,,English,,core,,official national office,,,,,,,web:98,syria_master_merged_registry.csv
+,IP,,MOC copyright services,,,,https://moc.gov.sy/contact-us/services,,Arabic/English,,core,,official ministry,,,,,,,web:106,syria_master_merged_registry.csv
+,Investment,,Investment laws,,,,https://www.syria.law/index.php/legislation/investment-laws/,,English,,core,,secondary legal guide,,,,,,,web:53,syria_master_merged_registry.csv
+,Nationality,,Nationality/civil status,,,,https://www.syria.law/index.php/legislation/family-law/,,English,,core,,secondary legal guide,,,,,,,web:99,syria_master_merged_registry.csv
+,Tax,,Taxation law,,,,https://www.syria.law/index.php/legislation/taxation-law/,,English,,core,,secondary legal guide,,,,,,,web:79,syria_master_merged_registry.csv
+,Tax,,Tax authority,,,,https://www.syriantax.gov.sy/,,Arabic,,core,,official authority,,,,,,,web:74,syria_master_merged_registry.csv
+,Banking,,Banking law,,,,https://www.cb.gov.sy/index.php?page=list&ex=2&dir=laws&lang=2&sorc=4&service=5,,Arabic/English,,core,,official regulator,,,,,,,web:70,syria_master_merged_registry.csv
+,Telecom,,Telecom law,,,,https://www.moct.gov.sy/sites/default/files/uploadss/TelecomLawEnglish.pdf,,English,,sector,,official ministry PDF,,,,,,,web:51,syria_master_merged_registry.csv
+,Telecom,,Telecom regulator,,,,https://sytpra.gov.sy/,,Arabic,,sector,,official regulator,,,,,,,web:57,syria_master_merged_registry.csv
+,Energy,,Environment/energy,,,,https://www.syria.law/index.php/legislation/,,English,,sector,,secondary legal guide,,,,,,,web:87,syria_master_merged_registry.csv
+,Public admin,,Administrative law,,,,https://dev.moad.gov.sy/legislation,,Arabic,,core,,official ministry,,,,,,,web:37,syria_master_merged_registry.csv
+,General,,Law guide Syria,,,,https://guides.loc.gov/law-syria,,English,,core,,official research guide,,,,,,,web:40,syria_master_merged_registry.csv
+,Arbitration,,,,Arbitration act,,https://urbanlex.unhabitat.org/laws/syria/arbitration-act-73603,,English,,core,,international database,,,,,,,web:113,syria_master_merged_registry.csv
+,Arbitration,,,,Syria Arbitration Law PDF,,https://www.international-arbitration-attorney.com/wp-content/uploads/2013/07/Syria-Arbitration-Law.pdf,,English,,core,,secondary legal PDF,,,,,,,web:112,syria_master_merged_registry.csv
+,Arbitration,,,,The New Syrian Arbitration Act,,https://www.sayedlaw.com/The%20New%20Syrian%20Arbitration%20Act%20No.%204%20of%202008.pdf,,English,,core,,secondary legal PDF,,,,,,,web:115,syria_master_merged_registry.csv
+,Arbitration,,,,Arbitration law chapter,,https://arbitrationlaw.com/library/syrian-arab-republic-chapter-15-practitioners-guide-arbitration-middle-east-and-north-africa,,English,,core,,secondary guide,,,,,,,web:125,syria_master_merged_registry.csv
+,Arbitration,,,,Arbitration law page,,https://www.aia-adr.com/copy-of-copy-of-copy-of-8,,English,,core,,secondary guide,,,,,,,web:119,syria_master_merged_registry.csv
+,Customs,,,,ASYCUDA portal,,http://asycuda.customs.gov.sy/,,Arabic,,sector,,official customs portal,,,,,,,web:116,syria_master_merged_registry.csv
+,Customs,,,,WIPO Lex customs law,,https://www.wipo.int/wipolex/en/legislation/details/10815,,English,,sector,,official international database,,,,,,,web:118,syria_master_merged_registry.csv
+,Customs,,,,EOI India customs overview,,https://eoi.gov.in/damascus/?3048?000,,English,,sector,,foreign mission guidance,,,,,,,web:123,syria_master_merged_registry.csv
+,Procurement,,,,Public procurement law,,https://www.syria.law/index.php/legislation/public-procurement-law/,,English,,sector,,secondary legal guide,,,,,,,web:117,syria_master_merged_registry.csv
+,Procurement,,,,Global public procurement database Syria,,https://www.globalpublicprocurementdata.org/gppd/country_profile/SY,,English,,sector,,international database,,,,,,,web:114,syria_master_merged_registry.csv
+,Case law,,,,Case law index,,https://www.syria.law/index.php/case-law/,,English,,core,,secondary legal guide,,,,,,,web:121,syria_master_merged_registry.csv
+,Commercial,,,,IPR country guide Syria,,https://infoprod.co.il/country/syria2g.htm,,English,,supporting,,secondary guide,,,,,,,web:124,syria_master_merged_registry.csv
